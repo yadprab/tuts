@@ -1,0 +1,98 @@
+@import "./reset.css";
+
+:root {
+  --primary-color: #3c8066;
+  --text-color: #222831;
+  --sub-text-color: #a1a1aa;
+  --font-family-title: "Inter", sans-serif;
+  --font-family-text: "Spline Sans", sans-serif;
+  --bg: #f3eae3;
+}
+
+body {
+  background-color: var(--bg);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+.container {
+  display: flex;
+  justify-content: center;
+  width: 600px;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+}
+img {
+  border-top-left-radius: 10px;
+  border-bottom-left-radius: 10px;
+  
+}
+
+.description {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.title {
+  font-family: var(--font-family-title);
+  font-size: 12px;
+  text-transform: uppercase;
+  color: var(--sub-text-color);
+  letter-spacing: 3px;
+}
+
+h1 {
+  font-family: var(--font-family-title);
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.sub-title {
+  font-family: var(--font-family-text);
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--sub-text-color);
+}
+
+.price {
+  display: flex;
+  gap: 10px;
+}
+
+.new-price {
+  font-family: var(--font-family-title);
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--primary-color);
+}
+
+.old-price {
+  text-decoration: line-through;
+  font-size: 12px;
+  color: var(--sub-text-color);
+}
+
+button {
+  background-color: var(--primary-color);
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+  max-width: 150px;
+}
+
+.price-btn {
+  display: flex;
+  justify-content: center;
+}
+
+@media (max-width: 768px) {
+    
+    .container{
+       flex-direction: column;
+    }
+}
